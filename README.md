@@ -800,6 +800,7 @@ graphify label ./my-project --backend=openai --model gpt-4o   # force a specific
 
 - [How it works](docs/how-it-works.md) — the extraction pipeline, community detection, confidence scoring, benchmarks
 - [ARCHITECTURE.md](ARCHITECTURE.md) — module breakdown, how to add a language
+- [Reading the codebase](docs/reading-the-codebase.md) — a study guide to graphify's own source: the dispatch funnel, cross-file resolution, clustering trade-offs, and how one skill ships to 24 host names
 - [Optional integrations](docs/docker-mcp-sqlite.md) — Docker MCP Toolkit + SQLite
 - [The Memory Layer](https://safishamsi.gumroad.com/l/qetvlo) — the book on the ideas behind graphify, the architecture end to end
 
